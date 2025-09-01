@@ -1,1 +1,2 @@
-print("demo")
+print("de")
+print(1)
